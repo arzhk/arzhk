@@ -1,20 +1,68 @@
-![profile Gif](/img/profile.gif)
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Aaron (@arzhk), full stack developer in London, UK" src="assets/header-light.svg" width="100%">
+</picture></p>
 
-## Hello! I'm Aaron, a full stack developer from London.
+<!--
+  Optional: your animated profile GIF. It already lives at img/profile.gif in the
+  arzhk/arzhk repo. To show it under the banner, move the <p> line below out of
+  this comment. To use a different picture, replace img/profile.gif with it.
 
-Check out my portfolio <a href="https://aaronrizhik.com/" target="_blank">Here</a>
+  <p><img alt="" src="img/profile.gif" width="100%"></p>
+-->
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aaronrizhik) 
+I love crafting beautiful interfaces and experiences. In everything I build, across web, mobile and desktop, I care about the small details that make a product feel polished and a joy to use.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=arzhk&theme=merko&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=arzhk&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=arzhk&theme=merko&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p>
+  <a href="https://aaronrizhik.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img alt="Portfolio" src="assets/link-portfolio-light.svg" height="40"></picture></a>
+  <a href="https://linkedin.com/in/aaronrizhik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img alt="LinkedIn" src="assets/link-linkedin-light.svg" height="40"></picture></a>
+  <a href="https://x.com/_arzhk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img alt="X (@_arzhk)" src="assets/link-x-light.svg" height="40"></picture></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=arzhk&icon=0&color=6)](https://visitcount.itsvg.in)
+<br>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-now-dark.svg">
+  <img alt="Now" src="assets/section-now-light.svg" width="100%">
+</picture>
+
+I'm fascinated by where AI is taking software, and I'm exploring it hands on:
+
+- **Agent orchestration**: getting several AI agents to work together on real tasks
+- **AI applications**: products with AI at their core
+- **AI workflows**: shaping how people and agents hand work back and forth
+- **Efficiency with AI**: doing more, faster, without losing quality
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg">
+  <img alt="Featured work" src="assets/section-work-light.svg" width="100%">
+</picture>
+
+<p><a href="https://noml.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-noml-dark.svg">
+  <img alt="Noml, a desktop app for running coding agents, at noml.app" src="assets/work-noml-light.svg" width="100%">
+</picture></a></p>
+
+<p><a href="https://devpond.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-devpond-dark.svg">
+  <img alt="DevPond, a dev-learning app for iOS and Android, at devpond.app" src="assets/work-devpond-light.svg" width="100%">
+</picture></a></p>
+
+<p><a href="https://seeking-sunrise.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-seeking-sunrise-dark.svg">
+  <img alt="Seeking Sunrise, a trading card game, at seeking-sunrise.com" src="assets/work-seeking-sunrise-light.svg" width="100%">
+</picture></a></p>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-activity-dark.svg">
+  <img alt="GitHub activity" src="assets/section-activity-light.svg" width="100%">
+</picture>
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=arzhk&card_width=880&border_radius=16&background=0c0c0e&border=212127&stroke=212127&ring=a2df3a&fire=a2df3a&currStreakNum=f4f4f6&sideNums=f4f4f6&currStreakLabel=a2df3a&sideLabels=b3b3bc&dates=7e7e8b">
+  <img alt="Aaron's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=arzhk&card_width=880&border_radius=16&background=fcfcfc&border=e6e6e9&stroke=e6e6e9&ring=a2df3a&fire=a2df3a&currStreakNum=17171c&sideNums=17171c&currStreakLabel=497000&sideLabels=54545f&dates=71717a" width="100%">
+</picture></p>
